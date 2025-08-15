@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Roboto+Slab:wght@400;700&display=swap');
+
+:root {
+    --azul-claro: #2a9df4;
+    --verde-saude: #28a745;
+    --cinza-claro: #f8f9fa;
+    --preto: #1c1c1c;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cinza-claro);
+    color: var(--preto);
+}
+
+header {
+    background-color: var(--azul-claro);
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+.nav-link {
+    color: #fff;
+    font-weight: 600;
+}
+
+.inicio-fundo {
+    background-image: url('img/logo-2.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+    color: #fff;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 40rem;
+    height: auto;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--verde-saude);
+    border-radius: 30px;
+    border: none;
+    color: #fff;
+}
+
+.display-4 {
+    text-shadow: 1px 1px #000;
+    font-family: 'Roboto Slab', serif;
+}
+
+#medicina {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/textura-saude.png') top right no-repeat;
+    background-size: contain;
+}
+
+#medicina .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--azul-claro);
+}
+
+#galeria {
+    background-color: #fff;
+}
+
+.fundo-galeria {
+    background: url('img/textura-saude.png') bottom right no-repeat;
+    background-size: 180px 180px;
+}
+
+#contato {
+    background-image: url('img/fundo-consultorio.jpg');
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    color: var(--preto);
+}
+
+.formulario button {
+    background-color: var(--azul-claro);
+    border: none;
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #e9ecef;
+    color: var(--preto);
+    border: none;
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+}
+
+.apresenta-lista {
+    display: none;
+}
